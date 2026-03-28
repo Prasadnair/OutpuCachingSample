@@ -1,0 +1,8 @@
+@ResponseCachingSample_HostAddress = https://localhost:7187
+
+GET {{ResponseCachingSample_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+GET {{ResponseCachingSample_HostAddress}}/weatherforecast/nocache
+Accept: application/json
